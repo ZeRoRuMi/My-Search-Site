@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Search Engine</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f2f2f2;
+      margin-top: 150px;
+    }
+
+    h1 {
+      font-size: 60px;
+      color: #4285F4;
+      margin-bottom: 30px;
+    }
+
+    input {
+      width: 450px;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: #4285F4;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #3367d6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>MiniSearch</h1>
+
+  <input type="text" id="searchBox" placeholder="Search the web...">
+  <br>
+  <button onclick="search()">Search</button>
+
+  <script>
+    function search() {
+      let query = document.getElementById("searchBox").value;
+
+      if (query.trim() !== "") {
+        window.location.href =
+          "https://www.google.com/search?q=" + encodeURIComponent(query);
+      }
+    }
+  </script>
+
+</body>
+</html>
